@@ -22,4 +22,4 @@ jobs:
       - uses: github/codeql-action/init@f051dc808ef3645eb0d08647ec751634ec2304ac # v4
         with:
           languages: python
-      - uses: github/codeql-action/analyze@f051dc808ef3645eb0d08647ec751634ec2304ac # v4
+      - uses: github/codeql-action/analyze@43823006c2d6e078f030f23b810e689de02a1268 # v4
